@@ -43,7 +43,7 @@ const COMMUNITY_SKILLS = [
     id: 'tidyfactor-brain',
     name: 'Brain & Memory OS',
     nameAr: 'العقل والذاكرة السيادية',
-    version: '3.0.0',
+    version: '3.0.1',
     category: 'governance',
     desc: 'Cognitive OS, 4-tier memory governance, sovereign workspace switcher & stdio MCP server.',
     descAr: 'نظام التشغيل الإدراكي، حوكمة الذاكرة رباعية المستويات، مبدل مساحات العمل وخادم MCP السيادي.',
