@@ -28,56 +28,136 @@
       "name": "TidyFactor Cinematic",
       "version": "3.6.0",
       "description": "TidyFactor Cinematic — Scroll-Driven Luxury Experience Engine — Apple × Cartier Aesthetic for AI Agents",
-      "archive": "tidyfactor-cinematic.skill"
+      "archive": "tidyfactor-cinematic.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-cleaner",
       "name": "TidyFactor Cleaner",
       "version": "1.4.0",
       "description": "Universal Developer Environment, IDE, Framework & System Hygiene Engine with Contextual Decision Layer (CDL)",
-      "archive": "tidyfactor-cleaner.skill"
+      "archive": "tidyfactor-cleaner.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-design",
       "name": "TidyFactor Design",
       "version": "1.10.0",
       "description": "TidyFactor Design track — code-native UI design lifecycle engine (Figma alternative) with Contextual Decision Layer (CDL)",
-      "archive": "tidyfactor-design.skill"
+      "archive": "tidyfactor-design.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-doc",
       "name": "TidyFactor Doc",
       "version": "1.10.0",
       "description": "TidyFactor Doc — Code Documentation Builder, ADR Architect, llms.txt Standard Generator, Link Auditor & Triple-Engine Publishing Platform (VitePress, MkDocs Material & Docsify) for AI Coding Agents",
-      "archive": "tidyfactor-doc.skill"
+      "archive": "tidyfactor-doc.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-github",
       "name": "TidyFactor GitHub",
       "version": "1.3.1",
       "description": "TidyFactor GitHub — GitHub Platform Operations, Governance, Content, Experience & Intelligence Engine for AI Coding Agents",
-      "archive": "tidyfactor-github.skill"
+      "archive": "tidyfactor-github.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-html",
       "name": "TidyFactor HTML",
       "version": "1.3.0",
       "description": "TidyFactor HTML track — 100% static HTML/CSS/JS platform starter with Contextual Decision Layer (CDL) & Agentic Browsing Readiness",
-      "archive": "tidyfactor-html.skill"
+      "archive": "tidyfactor-html.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-htmx",
       "name": "TidyFactor HTMX",
       "version": "1.2.0",
       "description": "TidyFactor HTMX track — Server-Driven Hypermedia Interactivity with Contextual Decision Layer (CDL)",
-      "archive": "tidyfactor-htmx.skill"
+      "archive": "tidyfactor-htmx.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-js",
       "name": "TidyFactor JS",
       "version": "1.2.0",
       "description": "TidyFactor Vanilla JS track — Framework-Free Reactive Vanilla SPA with Contextual Decision Layer (CDL)",
-      "archive": "tidyfactor-js.skill"
+      "archive": "tidyfactor-js.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-marketing",
@@ -101,14 +181,34 @@
       "name": "TidyFactor Next.js",
       "version": "1.4.0",
       "description": "TidyFactor Next.js track — production-grade multi-tenant SaaS on Next.js 16, React 19, TypeScript strict, and Supabase with CDL Contextual Decision Layer",
-      "archive": "tidyfactor-next.skill"
+      "archive": "tidyfactor-next.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (mitigated + baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-php",
       "name": "TidyFactor PHP",
       "version": "1.2.0",
       "description": "TidyFactor PHP Mono track — Modern Server-Rendered Modular Monolith (Flight + Medoo + Plates) with Contextual Decision Layer (CDL)",
-      "archive": "tidyfactor-php.skill"
+      "archive": "tidyfactor-php.skill",
+      "trust_pipeline": {
+        "security_scanner": "SkillSpector v2.14.0 (--no-llm)",
+        "security_status": "PASS (baselined)",
+        "benchmark_status": "Pending (Tier 3 evals)",
+        "skill_card": "skill-card.md",
+        "benchmark": "BENCHMARK.md",
+        "baseline": ".skillspector-baseline.json",
+        "oms_signed": false,
+        "last_scanned": "2026-12-22"
+      }
     },
     {
       "id": "tidyfactor-skill-architect",
