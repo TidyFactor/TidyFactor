@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * ⚡ TidyFactor CLI v2.1.1 — Universal AI Agent Skills Engine & Interactive Terminal Suite
+ * ⚡ TidyFactor CLI v2.3.0 — Universal AI Agent Skills Engine & Interactive Terminal Suite
  * 
  * Zero-dependency interactive wizard, agentic multi-mounting, context-aware stack detection,
  * resilient quad-channel resolver, governance lockfile, and full native bilingual support (EN/AR).
@@ -22,7 +22,7 @@ const { execSync } = require('child_process');
 const readline = require('readline');
 const crypto = require('crypto');
 
-const VERSION = '2.2.0';
+const VERSION = '2.3.0';
 const REGISTRY_HOST = process.env.TIDYFACTOR_REGISTRY_HOST || 'tidyfactor.com';
 const REGISTRY_API_PATH = '/api/v1/skills';
 
@@ -109,7 +109,7 @@ const COMMUNITY_SKILLS = [
     id: 'tidyfactor-marketing',
     name: 'Marketing & SEO',
     nameAr: 'محرك التسويق والنمو وسيو',
-    version: '1.7.0',
+    version: '1.8.0',
     category: 'growth',
     desc: 'Generative Engine Optimization (GEO), AI Direct-response marketing, pillar-cluster SEO & MENA growth.',
     descAr: 'تحسين محركات التوليد GEO، والتسويق بالاستجابة المباشرة، وسيو العناقيد والمحاور، وحملات النمو.',
@@ -175,7 +175,7 @@ const COMMUNITY_SKILLS = [
     id: 'tidyfactor-cleaner',
     name: 'Cleaner & Workstation Hygiene',
     nameAr: 'محرك تنظيف وتحسين محطة العمل',
-    version: '1.3.0',
+    version: '1.4.0',
     category: 'hygiene',
     desc: 'Universal developer workstation, IDE, framework cache & system hygiene engine with process lock resolution.',
     descAr: 'محرك عام وعالمي لتنظيف وتحسين بيئات العمل، وحذف كاش أطر العمل، وحل إقفال العمليات بأمان تام.',

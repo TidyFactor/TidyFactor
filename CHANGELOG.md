@@ -1,5 +1,18 @@
 # CHANGELOG — TidyFactor Skills Suite & CLI
 
+## TidyFactor Skills Suite & CLI v2.3.0 (2026-12-22)
+
+Ecosystem synchronization release aligning all 14 GitHub-backed skills, repository governance, Rule 10 runtime manifests, Rule 11 memory freshness, and Rule 13 8-language documentation.
+
+### Key Highlights
+- **`TidyFactor/Brain` (`v3.0.0`)**: Published as a new public GitHub repository with Rule 10 `manifest.json`, Rule 11 timestamps, 8-language READMEs, active `Main Branch Protection` ruleset, and `v3.0.0` release assets.
+- **`TidyFactor/Cleaner` (`v1.4.0`)**: Reconnected and released with NTFS Directory Junction offloading (`commands/migrate.md`, `workflows/migrate-junction.md`), updater safety guards, `@tidyfactor/cleaner` & `Apache-2.0` alignment, and 8-language READMEs.
+- **`tidyfactor-marketing` (`v1.8.0`)**: Updated suite manifest and CLI catalog to `v1.8.0`.
+- **Rule 10 & Rule 11 Maintenance Sync (`Cinematic`, `Next`, `HTML`, `HTMX`, `JS`, `PHP`)**: Added `manifest.json` to `tidyfactor-cinematic` and `<!-- last-verified: 2026-12-22 -->` timestamps across 43 memory files via merged PRs.
+- **Control Plane Synchronization**: Updated `MANIFEST.json`, `bin/cli.js`, and `package.json` to `v2.3.0` (14 published GitHub tracks).
+
+---
+
 ## TidyFactor Skills Suite & CLI v2.2.0 (2026-10-22)
 
 Major ecosystem feature release introducing the **TidyFactor Cleaner** engine, upgrading to 14 core tracks, updating all community engines to latest production baselines, and synchronizing multi-agent governance across the entire ecosystem.
